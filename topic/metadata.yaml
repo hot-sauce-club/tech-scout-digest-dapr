@@ -1,0 +1,36 @@
+# Metadata for this digest.
+# Fill these in once and refer back to them if anything in the digest
+# is later questioned.
+
+topic: _replace with the topic name_
+slug: _replace with a short, URL-safe identifier_
+created: _YYYY-MM-DD_
+last_updated: _YYYY-MM-DD_
+
+# Who or what produced this digest.
+author:
+  name: _e.g. "dean" or "agentmail-research-agent"_
+  type: human | agent | hybrid
+
+# The model and tooling used, if an agent produced it.
+# Leave blank or remove if the digest was human-only.
+model:
+  provider: _e.g. "anthropic", "openai", "nousresearch"_
+  name: _e.g. "claude-sonnet-4"_
+  knowledge_cutoff: _YYYY-MM_
+
+# Where the research was kicked off.
+origin:
+  type: issue | chat | cron | manual
+  url: _link to the triggering issue / chat / cron run_
+
+# Scope at a glance — see topic/scope.md for the long form.
+scope:
+  in: []
+  out: []
+  time_window: _e.g. "2023-onwards"_
+  audience: _e.g. "working engineers"_
+
+# Sources consulted, kept terse — full audit trail in evidence/sources/.
+sources_consulted: 0
+high_quality_sources: 0
